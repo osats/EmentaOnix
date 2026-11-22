@@ -1,35 +1,46 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-11-21",
+  "data": "2026-11-22",
   "preco": 19.5,
-  "atualizado": "2026-11-21T11:25:30",
+  "atualizado": "2026-11-22T19:13:29",
   "pratos": {
     "sopa": {
-      "pt": "Sopa de agrião",
-      "en": "Watercress soup",
-      "alergenios": []
+      "pt": "Creme de cenoura",
+      "en": "Carrot cream",
+      "alergenios": [
+        "B",
+        "N"
+      ]
     },
     "peixe": {
-      "pt": "Arroz de polvo",
-      "en": "Octopus rice",
+      "pt": "Salmão com migas",
+      "en": "Salmon with black-eyed beans and crumbled maize bread",
       "alergenios": [
+        "A",
         "D",
-        "O",
-        "P"
+        "G",
+        "O"
       ]
     },
     "carne": {
-      "pt": "Grelhada mista",
-      "en": "Mixed grilled meat",
-      "alergenios": []
+      "pt": "Vitela à Lafões",
+      "en": "Lafões roasted veal",
+      "alergenios": [
+        "A",
+        "C",
+        "F",
+        "G"
+      ]
     },
     "sobremesa": {
-      "pt": "Mousse de Oreo",
-      "en": "Oreo mousse",
+      "pt": "Cheesecake",
+      "en": "Cheesecake",
       "alergenios": [
         "A",
         "B",
-        "C"
+        "C",
+        "D",
+        "G"
       ]
     }
   },
