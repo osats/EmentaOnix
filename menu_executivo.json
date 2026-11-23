@@ -1,8 +1,8 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-11-22",
+  "data": "2026-11-23",
   "preco": 19.5,
-  "atualizado": "2026-11-22T19:13:41",
+  "atualizado": "2026-11-23T11:00:28",
   "pratos": {
     "sopa": {
       "pt": "Creme de cenoura",
@@ -13,34 +13,30 @@
       ]
     },
     "peixe": {
-      "pt": "Salmão com migas",
-      "en": "Salmon with black-eyed beans and crumbled maize bread",
+      "pt": "Salmão à aveirense",
+      "en": "Roasted salmon with butter sauce",
       "alergenios": [
-        "A",
-        "D",
-        "G",
+        "B",
         "O"
       ]
     },
     "carne": {
-      "pt": "Vitela à Lafões",
-      "en": "Lafões roasted veal",
+      "pt": "Vitela assada com molho de cogumelos",
+      "en": "Roast veal with mushroom sauce",
       "alergenios": [
-        "A",
-        "C",
+        "D",
+        "E",
         "F",
-        "G"
+        "Q"
       ]
     },
     "sobremesa": {
-      "pt": "Cheesecake",
-      "en": "Cheesecake",
+      "pt": "Baba de camelo",
+      "en": "Caramel mousse with condensed milk and eggs",
       "alergenios": [
         "A",
         "B",
-        "C",
-        "D",
-        "G"
+        "C"
       ]
     }
   },
