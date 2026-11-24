@@ -1,38 +1,35 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-11-23",
+  "data": "2026-11-24",
   "preco": 19.5,
-  "atualizado": "2026-11-23T11:00:28",
+  "atualizado": "2026-11-24T11:39:29",
   "pratos": {
     "sopa": {
-      "pt": "Creme de cenoura",
-      "en": "Carrot cream",
+      "pt": "Sopa de espinafres",
+      "en": "Spinach soup",
       "alergenios": [
         "B",
-        "N"
+        "E"
       ]
     },
     "peixe": {
-      "pt": "Salmão à aveirense",
-      "en": "Roasted salmon with butter sauce",
+      "pt": "Dourada grelhada",
+      "en": "Grilled seabream",
       "alergenios": [
-        "B",
         "O"
       ]
     },
     "carne": {
-      "pt": "Vitela assada com molho de cogumelos",
-      "en": "Roast veal with mushroom sauce",
+      "pt": "Panadinhos à milanesa",
+      "en": "Breaded cutlets milanese style",
       "alergenios": [
-        "D",
-        "E",
-        "F",
-        "Q"
+        "A",
+        "C"
       ]
     },
     "sobremesa": {
-      "pt": "Baba de camelo",
-      "en": "Caramel mousse with condensed milk and eggs",
+      "pt": "Pudim da casa",
+      "en": "House pudding",
       "alergenios": [
         "A",
         "B",
