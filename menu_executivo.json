@@ -1,39 +1,41 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-11-25",
+  "data": "2026-11-26",
   "preco": 19.5,
-  "atualizado": "2026-11-25T11:47:38",
+  "atualizado": "2026-11-26T12:23:18",
   "pratos": {
     "sopa": {
-      "pt": "Creme de legumes",
-      "en": "Vegetables cream",
+      "pt": "Caldo verde",
+      "en": "Green soup",
       "alergenios": [
-        "B",
-        "E"
+        "A"
       ]
     },
     "peixe": {
-      "pt": "Salmão no forno",
-      "en": "Roasted salmon",
+      "pt": "Bacalhau à Brás",
+      "en": "Codfish with straw potatoes, eggs, onions and olives",
       "alergenios": [
-        "A",
         "B",
-        "C",
-        "G"
+        "O"
       ]
     },
     "carne": {
-      "pt": "Carne de porco à portuguesa",
-      "en": "Portuguese style pork",
-      "alergenios": []
+      "pt": "Strogonoff de frango",
+      "en": "Chicken stroganoff",
+      "alergenios": [
+        "B",
+        "C",
+        "F",
+        "G"
+      ]
     },
     "sobremesa": {
-      "pt": "Baba de camelo",
-      "en": "Caramel mousse with condensed milk and eggs",
+      "pt": "Natas do céu",
+      "en": "Heavenly cream",
       "alergenios": [
         "A",
         "B",
-        "C"
+        "G"
       ]
     }
   },
