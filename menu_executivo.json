@@ -1,41 +1,37 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-11-26",
+  "data": "2026-11-27",
   "preco": 19.5,
-  "atualizado": "2026-11-26T12:23:18",
+  "atualizado": "2026-11-27T11:41:39",
   "pratos": {
     "sopa": {
-      "pt": "Caldo verde",
-      "en": "Green soup",
+      "pt": "Sopa de alho francês",
+      "en": "Leek soup",
       "alergenios": [
-        "A"
+        "E"
       ]
     },
     "peixe": {
-      "pt": "Bacalhau à Brás",
-      "en": "Codfish with straw potatoes, eggs, onions and olives",
+      "pt": "Pescada frita com arroz de feijão",
+      "en": "Fried hake with bean rice",
       "alergenios": [
-        "B",
+        "A",
+        "D",
         "O"
       ]
     },
     "carne": {
-      "pt": "Strogonoff de frango",
-      "en": "Chicken stroganoff",
-      "alergenios": [
-        "B",
-        "C",
-        "F",
-        "G"
-      ]
+      "pt": "Medalhões de vitela com arroz e batata frita",
+      "en": "Veal with rice and French fries",
+      "alergenios": []
     },
     "sobremesa": {
-      "pt": "Natas do céu",
-      "en": "Heavenly cream",
+      "pt": "Serradura",
+      "en": "Whipped cream, condensed milk and crushed biscuits in layers",
       "alergenios": [
         "A",
         "B",
-        "G"
+        "C"
       ]
     }
   },
