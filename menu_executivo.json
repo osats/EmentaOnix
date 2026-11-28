@@ -1,33 +1,41 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-11-27",
+  "data": "2026-11-28",
   "preco": 19.5,
-  "atualizado": "2026-11-27T11:41:39",
+  "atualizado": "2026-11-28T11:03:48",
   "pratos": {
     "sopa": {
-      "pt": "Sopa de alho francês",
-      "en": "Leek soup",
+      "pt": "Creme de cenoura",
+      "en": "Carrot cream",
       "alergenios": [
-        "E"
+        "B",
+        "N"
       ]
     },
     "peixe": {
-      "pt": "Pescada frita com arroz de feijão",
-      "en": "Fried hake with bean rice",
+      "pt": "Filetes com molho de marisco",
+      "en": "Fillets with seafood sauce",
       "alergenios": [
         "A",
-        "D",
-        "O"
+        "B",
+        "C",
+        "M",
+        "P"
       ]
     },
     "carne": {
-      "pt": "Medalhões de vitela com arroz e batata frita",
-      "en": "Veal with rice and French fries",
-      "alergenios": []
+      "pt": "Bife com três pimentas",
+      "en": "Three pepper steak",
+      "alergenios": [
+        "A",
+        "B",
+        "F",
+        "G"
+      ]
     },
     "sobremesa": {
-      "pt": "Serradura",
-      "en": "Whipped cream, condensed milk and crushed biscuits in layers",
+      "pt": "Baba de camelo",
+      "en": "Caramel mousse with condensed milk and eggs",
       "alergenios": [
         "A",
         "B",
