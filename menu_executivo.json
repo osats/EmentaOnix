@@ -1,38 +1,36 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-11-29",
+  "data": "2026-11-30",
   "preco": 19.5,
-  "atualizado": "2026-11-29T10:44:33",
+  "atualizado": "2026-11-30T12:27:23",
   "pratos": {
     "sopa": {
-      "pt": "Sopa juliana",
-      "en": "Portuguese julienne soup",
-      "alergenios": []
-    },
-    "peixe": {
-      "pt": "Bacalhau à Brás",
-      "en": "Codfish with straw potatoes, eggs, onions and olives",
+      "pt": "Creme de legumes",
+      "en": "Vegetables cream",
       "alergenios": [
         "B",
+        "E"
+      ]
+    },
+    "peixe": {
+      "pt": "Dourada grelhada",
+      "en": "Grilled seabream",
+      "alergenios": [
         "O"
       ]
     },
     "carne": {
-      "pt": "Vitela assada com batata à padeiro",
-      "en": "Roasted veal sided with roasted potatoes",
-      "alergenios": [
-        "B",
-        "C",
-        "G"
-      ]
+      "pt": "Perninha de frango com batata assada",
+      "en": "Chicken leg with roasted potatoes",
+      "alergenios": []
     },
     "sobremesa": {
-      "pt": "Mousse de Oreo",
-      "en": "Oreo mousse",
+      "pt": "Panacota de frutos vermelhos",
+      "en": "Red fruit pannacotta",
       "alergenios": [
         "A",
         "B",
-        "C"
+        "I"
       ]
     }
   },
