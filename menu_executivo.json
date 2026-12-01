@@ -1,36 +1,41 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "preco": 19.5,
-  "atualizado": "2026-11-30T12:27:23",
+  "atualizado": "2026-12-01T11:52:08",
   "pratos": {
     "sopa": {
-      "pt": "Creme de legumes",
-      "en": "Vegetables cream",
+      "pt": "Sopa de espinafres",
+      "en": "Spinach soup",
       "alergenios": [
         "B",
         "E"
       ]
     },
     "peixe": {
-      "pt": "Dourada grelhada",
-      "en": "Grilled seabream",
+      "pt": "Filete com arroz de tomate",
+      "en": "Hake fillet with tomato rice",
       "alergenios": [
+        "A",
+        "C",
         "O"
       ]
     },
     "carne": {
-      "pt": "Perninha de frango com batata assada",
-      "en": "Chicken leg with roasted potatoes",
-      "alergenios": []
+      "pt": "Estufado rústico de peru",
+      "en": "Rustic turkey stew",
+      "alergenios": [
+        "A",
+        "E"
+      ]
     },
     "sobremesa": {
-      "pt": "Panacota de frutos vermelhos",
-      "en": "Red fruit pannacotta",
+      "pt": "Pudim da casa",
+      "en": "House pudding",
       "alergenios": [
         "A",
         "B",
-        "I"
+        "C"
       ]
     }
   },
