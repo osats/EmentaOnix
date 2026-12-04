@@ -1,40 +1,32 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-12-03",
+  "data": "2026-12-04",
   "preco": 19.5,
-  "atualizado": "2026-12-03T10:38:27",
+  "atualizado": "2026-12-04T12:16:12",
   "pratos": {
     "sopa": {
-      "pt": "Sopa de feijão verde",
-      "en": "Green bean soup",
+      "pt": "Sopa de agrião",
+      "en": "Watercress soup",
       "alergenios": []
     },
     "peixe": {
-      "pt": "Bacalhau espiritual",
-      "en": "Cod with potatoes, bread and carrots au gratin",
+      "pt": "Tentáculos à lagareiro",
+      "en": "Roasted squid tentacles with potatoes",
       "alergenios": [
-        "B",
-        "G",
-        "O"
+        "M"
       ]
     },
     "carne": {
-      "pt": "Bife com três pimentas",
-      "en": "Three pepper steak",
-      "alergenios": [
-        "A",
-        "B",
-        "F",
-        "G"
-      ]
+      "pt": "Secretos rusticos",
+      "en": "Grilled pork with rustic fried potatoes",
+      "alergenios": []
     },
     "sobremesa": {
-      "pt": "Baba de camelo",
-      "en": "Caramel mousse with condensed milk and eggs",
+      "pt": "Gelatina",
+      "en": "Gelatin",
       "alergenios": [
         "A",
-        "B",
-        "C"
+        "B"
       ]
     }
   },
