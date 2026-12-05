@@ -1,32 +1,33 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-12-04",
+  "data": "2026-12-05",
   "preco": 19.5,
-  "atualizado": "2026-12-04T12:16:12",
+  "atualizado": "2026-12-05T11:10:15",
   "pratos": {
     "sopa": {
-      "pt": "Sopa de agrião",
-      "en": "Watercress soup",
+      "pt": "Sopa juliana",
+      "en": "Portuguese julienne soup",
       "alergenios": []
     },
     "peixe": {
-      "pt": "Tentáculos à lagareiro",
-      "en": "Roasted squid tentacles with potatoes",
+      "pt": "Dourada grelhada",
+      "en": "Grilled seabream",
       "alergenios": [
-        "M"
+        "O"
       ]
     },
     "carne": {
-      "pt": "Secretos rusticos",
-      "en": "Grilled pork with rustic fried potatoes",
+      "pt": "Espetadas de perú com batata rústica",
+      "en": "Mixed kebabs with potatoes",
       "alergenios": []
     },
     "sobremesa": {
-      "pt": "Gelatina",
-      "en": "Gelatin",
+      "pt": "Baba de camelo",
+      "en": "Caramel mousse with condensed milk and eggs",
       "alergenios": [
         "A",
-        "B"
+        "B",
+        "C"
       ]
     }
   },
