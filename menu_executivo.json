@@ -1,33 +1,38 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-12-05",
+  "data": "2026-12-06",
   "preco": 19.5,
-  "atualizado": "2026-12-05T11:10:19",
+  "atualizado": "2026-12-06T11:19:19",
   "pratos": {
     "sopa": {
-      "pt": "Sopa juliana",
-      "en": "Portuguese julienne soup",
-      "alergenios": []
+      "pt": "Creme de cenoura",
+      "en": "Carrot cream",
+      "alergenios": [
+        "B",
+        "N"
+      ]
     },
     "peixe": {
-      "pt": "Dourada grelhada",
-      "en": "Grilled seabream",
+      "pt": "Pescada frita com arroz de feijão",
+      "en": "Fried hake with bean rice",
       "alergenios": [
+        "A",
+        "D",
         "O"
       ]
     },
     "carne": {
-      "pt": "Espetadas de perú com batata rústica",
-      "en": "Mixed kebabs with potatoes",
+      "pt": "Medalhões de vitela com arroz e batata frita",
+      "en": "Veal with rice and French fries",
       "alergenios": []
     },
     "sobremesa": {
-      "pt": "Baba de camelo",
-      "en": "Caramel mousse with condensed milk and eggs",
+      "pt": "Mousse de chocolate",
+      "en": "Chocolate mousse",
       "alergenios": [
         "A",
         "B",
-        "C"
+        "I"
       ]
     }
   },
