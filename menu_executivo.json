@@ -1,33 +1,30 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-12-07",
+  "data": "2026-12-08",
   "preco": 19.5,
-  "atualizado": "2026-12-07T11:47:04",
+  "atualizado": "2026-12-08T12:02:29",
   "pratos": {
     "sopa": {
-      "pt": "Sopa de espinafres",
-      "en": "Spinach soup",
+      "pt": "Creme de legumes",
+      "en": "Vegetables cream",
       "alergenios": [
         "B",
         "E"
       ]
     },
     "peixe": {
-      "pt": "Dourada no forno",
-      "en": "Roasted seabream",
+      "pt": "Bacalhau espiritual",
+      "en": "Cod with potatoes, bread and carrots au gratin",
       "alergenios": [
         "B",
+        "G",
         "O"
       ]
     },
     "carne": {
-      "pt": "Fêveras à salsicheiro",
-      "en": "Stewed pork with sausage and pickles",
-      "alergenios": [
-        "A",
-        "D",
-        "E"
-      ]
+      "pt": "Perninha de frango com batata assada",
+      "en": "Chicken leg with roasted potatoes",
+      "alergenios": []
     },
     "sobremesa": {
       "pt": "Panacota de frutos vermelhos",
