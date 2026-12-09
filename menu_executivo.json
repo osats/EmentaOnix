@@ -1,38 +1,43 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-12-08",
+  "data": "2026-12-09",
   "preco": 19.5,
-  "atualizado": "2026-12-08T12:02:29",
+  "atualizado": "2026-12-09T13:56:27",
   "pratos": {
     "sopa": {
-      "pt": "Creme de legumes",
-      "en": "Vegetables cream",
+      "pt": "Sopa de alho francês",
+      "en": "Leek soup",
       "alergenios": [
-        "B",
         "E"
       ]
     },
     "peixe": {
-      "pt": "Bacalhau espiritual",
-      "en": "Cod with potatoes, bread and carrots au gratin",
-      "alergenios": [
-        "B",
-        "G",
-        "O"
-      ]
-    },
-    "carne": {
-      "pt": "Perninha de frango com batata assada",
-      "en": "Chicken leg with roasted potatoes",
-      "alergenios": []
-    },
-    "sobremesa": {
-      "pt": "Panacota de frutos vermelhos",
-      "en": "Red fruit pannacotta",
+      "pt": "Salmão no forno",
+      "en": "Roasted salmon",
       "alergenios": [
         "A",
         "B",
-        "I"
+        "C",
+        "G"
+      ]
+    },
+    "carne": {
+      "pt": "Bife com três pimentas",
+      "en": "Three pepper steak",
+      "alergenios": [
+        "A",
+        "B",
+        "F",
+        "G"
+      ]
+    },
+    "sobremesa": {
+      "pt": "Baba de camelo",
+      "en": "Caramel mousse with condensed milk and eggs",
+      "alergenios": [
+        "A",
+        "B",
+        "C"
       ]
     }
   },
