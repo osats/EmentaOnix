@@ -1,34 +1,28 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-12-09",
+  "data": "2026-12-10",
   "preco": 19.5,
-  "atualizado": "2026-12-09T13:56:27",
+  "atualizado": "2026-12-10T10:55:04",
   "pratos": {
     "sopa": {
-      "pt": "Sopa de alho francês",
-      "en": "Leek soup",
-      "alergenios": [
-        "E"
-      ]
+      "pt": "Sopa de feijão verde",
+      "en": "Green bean soup",
+      "alergenios": []
     },
     "peixe": {
-      "pt": "Salmão no forno",
-      "en": "Roasted salmon",
+      "pt": "Bacalhau à Brás",
+      "en": "Codfish with straw potatoes, eggs, onions and olives",
       "alergenios": [
-        "A",
         "B",
-        "C",
-        "G"
+        "O"
       ]
     },
     "carne": {
-      "pt": "Bife com três pimentas",
-      "en": "Three pepper steak",
+      "pt": "Panadinhos à milanesa",
+      "en": "Breaded cutlets milanese style",
       "alergenios": [
         "A",
-        "B",
-        "F",
-        "G"
+        "C"
       ]
     },
     "sobremesa": {
