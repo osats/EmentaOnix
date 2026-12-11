@@ -1,33 +1,33 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-12-10",
+  "data": "2026-12-11",
   "preco": 19.5,
-  "atualizado": "2026-12-10T10:55:04",
+  "atualizado": "2026-12-11T10:59:45",
   "pratos": {
     "sopa": {
-      "pt": "Sopa de feijão verde",
-      "en": "Green bean soup",
+      "pt": "Sopa juliana",
+      "en": "Portuguese julienne soup",
       "alergenios": []
     },
     "peixe": {
-      "pt": "Bacalhau à Brás",
-      "en": "Codfish with straw potatoes, eggs, onions and olives",
+      "pt": "Filetes com molho de marisco",
+      "en": "Fillets with seafood sauce",
       "alergenios": [
+        "A",
         "B",
-        "O"
+        "C",
+        "M",
+        "P"
       ]
     },
     "carne": {
-      "pt": "Panadinhos à milanesa",
-      "en": "Breaded cutlets milanese style",
-      "alergenios": [
-        "A",
-        "C"
-      ]
+      "pt": "Carne de porco à portuguesa",
+      "en": "Portuguese style pork",
+      "alergenios": []
     },
     "sobremesa": {
-      "pt": "Baba de camelo",
-      "en": "Caramel mousse with condensed milk and eggs",
+      "pt": "Pudim da casa",
+      "en": "House pudding",
       "alergenios": [
         "A",
         "B",
