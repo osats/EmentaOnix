@@ -1,37 +1,41 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-12-11",
+  "data": "2026-12-12",
   "preco": 19.5,
-  "atualizado": "2026-12-11T10:59:45",
+  "atualizado": "2026-12-12T11:56:59",
   "pratos": {
     "sopa": {
-      "pt": "Sopa juliana",
-      "en": "Portuguese julienne soup",
-      "alergenios": []
+      "pt": "Creme de legumes",
+      "en": "Vegetables cream",
+      "alergenios": [
+        "B",
+        "E"
+      ]
     },
     "peixe": {
-      "pt": "Filetes com molho de marisco",
-      "en": "Fillets with seafood sauce",
+      "pt": "Bacalhau espiritual",
+      "en": "Cod with potatoes, bread and carrots au gratin",
       "alergenios": [
-        "A",
         "B",
-        "C",
-        "M",
-        "P"
+        "G",
+        "O"
       ]
     },
     "carne": {
-      "pt": "Carne de porco à portuguesa",
-      "en": "Portuguese style pork",
-      "alergenios": []
+      "pt": "Assado rústico de porco e vitela com batata e legumes",
+      "en": "Rustic pork and veal roast with potatoes and vegetables",
+      "alergenios": [
+        "A",
+        "E"
+      ]
     },
     "sobremesa": {
-      "pt": "Pudim da casa",
-      "en": "House pudding",
+      "pt": "Panacota de frutos vermelhos",
+      "en": "Red fruit pannacotta",
       "alergenios": [
         "A",
         "B",
-        "C"
+        "I"
       ]
     }
   },
