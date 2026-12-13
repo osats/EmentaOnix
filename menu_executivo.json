@@ -1,37 +1,36 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-12-12",
+  "data": "2026-12-13",
   "preco": 19.5,
-  "atualizado": "2026-12-12T11:56:59",
+  "atualizado": "2026-12-13T12:26:00",
   "pratos": {
     "sopa": {
-      "pt": "Creme de legumes",
-      "en": "Vegetables cream",
+      "pt": "Sopa de espinafres",
+      "en": "Spinach soup",
       "alergenios": [
         "B",
         "E"
       ]
     },
     "peixe": {
-      "pt": "Bacalhau espiritual",
-      "en": "Cod with potatoes, bread and carrots au gratin",
+      "pt": "Bacalhau com natas",
+      "en": "Portuguese cod with cream",
       "alergenios": [
+        "A",
         "B",
-        "G",
-        "O"
+        "D",
+        "E",
+        "F"
       ]
     },
     "carne": {
-      "pt": "Assado rústico de porco e vitela com batata e legumes",
-      "en": "Rustic pork and veal roast with potatoes and vegetables",
-      "alergenios": [
-        "A",
-        "E"
-      ]
+      "pt": "Assado de lombo e vitela com batata gratinada",
+      "en": "Roast loin and veal with potato gratin",
+      "alergenios": []
     },
     "sobremesa": {
-      "pt": "Panacota de frutos vermelhos",
-      "en": "Red fruit pannacotta",
+      "pt": "Mousse de chocolate",
+      "en": "Chocolate mousse",
       "alergenios": [
         "A",
         "B",
