@@ -1,40 +1,41 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-12-13",
+  "data": "2026-12-14",
   "preco": 19.5,
-  "atualizado": "2026-12-13T12:26:00",
+  "atualizado": "2026-12-14T11:19:24",
   "pratos": {
     "sopa": {
-      "pt": "Sopa de espinafres",
-      "en": "Spinach soup",
+      "pt": "Canja de galinha",
+      "en": "Chicken soup",
       "alergenios": [
-        "B",
-        "E"
+        "A"
       ]
     },
     "peixe": {
-      "pt": "Bacalhau com natas",
-      "en": "Portuguese cod with cream",
+      "pt": "Salmão à aveirense",
+      "en": "Roasted salmon with butter sauce",
       "alergenios": [
-        "A",
         "B",
-        "D",
-        "E",
-        "F"
+        "O"
       ]
     },
     "carne": {
-      "pt": "Assado de lombo e vitela com batata gratinada",
-      "en": "Roast loin and veal with potato gratin",
-      "alergenios": []
+      "pt": "Vitela assada com molho de cogumelos",
+      "en": "Roast veal with mushroom sauce",
+      "alergenios": [
+        "D",
+        "E",
+        "F",
+        "Q"
+      ]
     },
     "sobremesa": {
-      "pt": "Mousse de chocolate",
-      "en": "Chocolate mousse",
+      "pt": "Baba de camelo",
+      "en": "Caramel mousse with condensed milk and eggs",
       "alergenios": [
         "A",
         "B",
-        "I"
+        "C"
       ]
     }
   },
