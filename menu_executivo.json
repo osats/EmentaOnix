@@ -1,41 +1,39 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-12-14",
+  "data": "2026-12-15",
   "preco": 19.5,
-  "atualizado": "2026-12-14T11:19:24",
+  "atualizado": "2026-12-15T11:00:36",
   "pratos": {
     "sopa": {
-      "pt": "Canja de galinha",
-      "en": "Chicken soup",
-      "alergenios": [
-        "A"
-      ]
+      "pt": "Sopa de legumes",
+      "en": "Vegetable soup",
+      "alergenios": []
     },
     "peixe": {
-      "pt": "Salmão à aveirense",
-      "en": "Roasted salmon with butter sauce",
+      "pt": "Dourada no forno",
+      "en": "Roasted seabream",
       "alergenios": [
         "B",
         "O"
       ]
     },
     "carne": {
-      "pt": "Vitela assada com molho de cogumelos",
-      "en": "Roast veal with mushroom sauce",
-      "alergenios": [
-        "D",
-        "E",
-        "F",
-        "Q"
-      ]
-    },
-    "sobremesa": {
-      "pt": "Baba de camelo",
-      "en": "Caramel mousse with condensed milk and eggs",
+      "pt": "Frango assado à avó",
+      "en": "Roasted chicken with rice and salad",
       "alergenios": [
         "A",
         "B",
-        "C"
+        "C",
+        "G"
+      ]
+    },
+    "sobremesa": {
+      "pt": "Mousse de chocolate",
+      "en": "Chocolate mousse",
+      "alergenios": [
+        "A",
+        "B",
+        "I"
       ]
     }
   },
