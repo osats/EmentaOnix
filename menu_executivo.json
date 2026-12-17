@@ -1,34 +1,36 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-12-16",
+  "data": "2026-12-17",
   "preco": 19.5,
-  "atualizado": "2026-12-16T12:48:31",
+  "atualizado": "2026-12-17T12:16:27",
   "pratos": {
     "sopa": {
-      "pt": "Caldo verde",
-      "en": "Green soup",
+      "pt": "Creme de legumes",
+      "en": "Vegetables cream",
       "alergenios": [
-        "A"
+        "B",
+        "E"
       ]
     },
     "peixe": {
-      "pt": "Salmão com molho de manteiga",
-      "en": "Salmon with butter sauce",
+      "pt": "Dourada grelhada",
+      "en": "Grilled seabream",
       "alergenios": [
         "O"
       ]
     },
     "carne": {
-      "pt": "Carne de porco à alentejana",
-      "en": "Portuguese pork and clams",
+      "pt": "Lombo assado à padeiro",
+      "en": "Baker-roasted loin",
       "alergenios": []
     },
     "sobremesa": {
-      "pt": "Gelatina",
-      "en": "Gelatin",
+      "pt": "Pudim flan",
+      "en": "Flan pudding",
       "alergenios": [
         "A",
-        "B"
+        "B",
+        "C"
       ]
     }
   },
