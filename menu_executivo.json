@@ -1,32 +1,32 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-12-17",
+  "data": "2026-12-18",
   "preco": 19.5,
-  "atualizado": "2026-12-17T12:16:34",
+  "atualizado": "2026-12-18T11:38:55",
   "pratos": {
     "sopa": {
-      "pt": "Creme de legumes",
-      "en": "Vegetables cream",
+      "pt": "Creme de cenoura",
+      "en": "Carrot cream",
       "alergenios": [
         "B",
-        "E"
+        "N"
       ]
     },
     "peixe": {
-      "pt": "Dourada grelhada",
-      "en": "Grilled seabream",
+      "pt": "Tentáculos à lagareiro",
+      "en": "Roasted squid tentacles with potatoes",
       "alergenios": [
-        "O"
+        "M"
       ]
     },
     "carne": {
-      "pt": "Lombo assado à padeiro",
-      "en": "Baker-roasted loin",
+      "pt": "Espetada rústica com arroz e feijão preto",
+      "en": "",
       "alergenios": []
     },
     "sobremesa": {
-      "pt": "Pudim flan",
-      "en": "Flan pudding",
+      "pt": "Baba de camelo",
+      "en": "Caramel mousse with condensed milk and eggs",
       "alergenios": [
         "A",
         "B",
