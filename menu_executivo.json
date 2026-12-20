@@ -1,39 +1,35 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-12-19",
+  "data": "2026-12-20",
   "preco": 19.5,
-  "atualizado": "2026-12-19T12:52:37",
+  "atualizado": "2026-12-20T12:33:35",
   "pratos": {
     "sopa": {
-      "pt": "Sopa camponesa",
-      "en": "Country-style soup",
-      "alergenios": []
+      "pt": "Creme de cenoura",
+      "en": "Carrot cream",
+      "alergenios": [
+        "B",
+        "N"
+      ]
     },
     "peixe": {
-      "pt": "Dourada grelhada",
-      "en": "Grilled seabream",
+      "pt": "Bacalhau com broa",
+      "en": "Baked cod with Portuguese cornbread crust",
       "alergenios": [
+        "D",
+        "F",
         "O"
       ]
     },
     "carne": {
-      "pt": "Bife com três pimentas",
-      "en": "Three pepper steak",
-      "alergenios": [
-        "A",
-        "B",
-        "F",
-        "G"
-      ]
+      "pt": "Leitão assado com batata chip e salada",
+      "en": "Roast suckling pig with potato chips and salad",
+      "alergenios": []
     },
     "sobremesa": {
-      "pt": "Pudim da casa",
-      "en": "House pudding",
-      "alergenios": [
-        "A",
-        "B",
-        "C"
-      ]
+      "pt": "Buffet de sobremesas",
+      "en": "Dessert buffet",
+      "alergenios": []
     }
   },
   "rodape": {
