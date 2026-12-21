@@ -1,16 +1,13 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-12-20",
+  "data": "2026-12-21",
   "preco": 19.5,
-  "atualizado": "2026-12-20T12:33:35",
+  "atualizado": "2026-12-21T14:55:28",
   "pratos": {
     "sopa": {
-      "pt": "Creme de cenoura",
-      "en": "Carrot cream",
-      "alergenios": [
-        "B",
-        "N"
-      ]
+      "pt": "Sopa juliana",
+      "en": "Portuguese julienne soup",
+      "alergenios": []
     },
     "peixe": {
       "pt": "Bacalhau com broa",
@@ -27,9 +24,13 @@
       "alergenios": []
     },
     "sobremesa": {
-      "pt": "Buffet de sobremesas",
-      "en": "Dessert buffet",
-      "alergenios": []
+      "pt": "Mousse de chocolate",
+      "en": "Chocolate mousse",
+      "alergenios": [
+        "A",
+        "B",
+        "I"
+      ]
     }
   },
   "rodape": {
