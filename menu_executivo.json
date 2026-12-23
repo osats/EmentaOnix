@@ -1,41 +1,41 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "preco": 19.5,
-  "atualizado": "2026-12-22T11:49:13",
+  "atualizado": "2026-12-23T10:41:50",
   "pratos": {
     "sopa": {
-      "pt": "Sopa de espinafres",
-      "en": "Spinach soup",
+      "pt": "Creme de cenoura",
+      "en": "Carrot cream",
       "alergenios": [
         "B",
-        "E"
+        "N"
       ]
     },
     "peixe": {
-      "pt": "Salmão à aveirense",
-      "en": "Roasted salmon with butter sauce",
+      "pt": "Filetes de pescada com arroz de tomate",
+      "en": "Hake fillets with tomato rice",
       "alergenios": [
-        "B",
         "O"
       ]
     },
     "carne": {
-      "pt": "Perninhas de frango estufadas à avó",
-      "en": "Stewed chicken with mashed potatoes",
+      "pt": "Bife com três pimentas",
+      "en": "Three pepper steak",
+      "alergenios": [
+        "A",
+        "B",
+        "F",
+        "G"
+      ]
+    },
+    "sobremesa": {
+      "pt": "Baba de camelo",
+      "en": "Caramel mousse with condensed milk and eggs",
       "alergenios": [
         "A",
         "B",
         "C"
-      ]
-    },
-    "sobremesa": {
-      "pt": "Natas do céu",
-      "en": "Heavenly cream",
-      "alergenios": [
-        "A",
-        "B",
-        "G"
       ]
     }
   },
