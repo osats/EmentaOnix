@@ -1,41 +1,33 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-12-23",
+  "data": "2026-12-25",
   "preco": 19.5,
-  "atualizado": "2026-12-23T10:41:50",
+  "atualizado": "2026-12-25T17:30:13",
   "pratos": {
     "sopa": {
-      "pt": "Creme de cenoura",
-      "en": "Carrot cream",
-      "alergenios": [
-        "B",
-        "N"
-      ]
+      "pt": "Aveludado de abóbora",
+      "en": "",
+      "alergenios": []
     },
     "peixe": {
-      "pt": "Filetes de pescada com arroz de tomate",
-      "en": "Hake fillets with tomato rice",
+      "pt": "Dourada grelhada",
+      "en": "Grilled seabream",
       "alergenios": [
         "O"
       ]
     },
     "carne": {
-      "pt": "Bife com três pimentas",
-      "en": "Three pepper steak",
-      "alergenios": [
-        "A",
-        "B",
-        "F",
-        "G"
-      ]
+      "pt": "Perú com batata à murro e migas",
+      "en": "Turkey with \"smashed\" potatoes and *migas* (bread-based side dish)",
+      "alergenios": []
     },
     "sobremesa": {
-      "pt": "Baba de camelo",
-      "en": "Caramel mousse with condensed milk and eggs",
+      "pt": "Mousse de chocolate",
+      "en": "Chocolate mousse",
       "alergenios": [
         "A",
         "B",
-        "C"
+        "I"
       ]
     }
   },
