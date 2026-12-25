@@ -2,7 +2,7 @@
   "tipo": "menu_executivo",
   "data": "2026-12-25",
   "preco": 19.5,
-  "atualizado": "2026-12-25T17:30:13",
+  "atualizado": "2026-12-25T19:41:10",
   "pratos": {
     "sopa": {
       "pt": "Aveludado de abóbora",
@@ -10,10 +10,13 @@
       "alergenios": []
     },
     "peixe": {
-      "pt": "Dourada grelhada",
-      "en": "Grilled seabream",
+      "pt": "Salmão no forno",
+      "en": "Roasted salmon",
       "alergenios": [
-        "O"
+        "A",
+        "B",
+        "C",
+        "G"
       ]
     },
     "carne": {
