@@ -1,28 +1,36 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-12-25",
+  "data": "2026-12-26",
   "preco": 19.5,
-  "atualizado": "2026-12-25T19:41:10",
+  "atualizado": "2026-12-26T12:32:26",
   "pratos": {
     "sopa": {
-      "pt": "Aveludado de abóbora",
-      "en": "",
-      "alergenios": []
+      "pt": "Sopa de alho francês",
+      "en": "Leek soup",
+      "alergenios": [
+        "E"
+      ]
     },
     "peixe": {
-      "pt": "Salmão no forno",
-      "en": "Roasted salmon",
+      "pt": "Bacalhau com natas",
+      "en": "Portuguese cod with cream",
       "alergenios": [
         "A",
         "B",
-        "C",
-        "G"
+        "D",
+        "E",
+        "F"
       ]
     },
     "carne": {
-      "pt": "Perú com batata à murro e migas",
-      "en": "Turkey with \"smashed\" potatoes and *migas* (bread-based side dish)",
-      "alergenios": []
+      "pt": "Vitela à Lafões",
+      "en": "Lafões roasted veal",
+      "alergenios": [
+        "A",
+        "C",
+        "F",
+        "G"
+      ]
     },
     "sobremesa": {
       "pt": "Mousse de chocolate",
