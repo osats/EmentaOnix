@@ -1,45 +1,40 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-12-26",
+  "data": "2026-12-27",
   "preco": 19.5,
-  "atualizado": "2026-12-26T12:32:26",
+  "atualizado": "2026-12-27T11:26:28",
   "pratos": {
     "sopa": {
-      "pt": "Sopa de alho francês",
-      "en": "Leek soup",
+      "pt": "Creme de legumes",
+      "en": "Vegetables cream",
       "alergenios": [
+        "B",
         "E"
       ]
     },
     "peixe": {
-      "pt": "Bacalhau com natas",
-      "en": "Portuguese cod with cream",
+      "pt": "Arroz de polvo",
+      "en": "Octopus rice",
       "alergenios": [
-        "A",
-        "B",
         "D",
-        "E",
-        "F"
+        "O",
+        "P"
       ]
     },
     "carne": {
-      "pt": "Vitela à Lafões",
-      "en": "Lafões roasted veal",
+      "pt": "Bife com três pimentas",
+      "en": "Three pepper steak",
       "alergenios": [
         "A",
-        "C",
+        "B",
         "F",
         "G"
       ]
     },
     "sobremesa": {
-      "pt": "Mousse de chocolate",
-      "en": "Chocolate mousse",
-      "alergenios": [
-        "A",
-        "B",
-        "I"
-      ]
+      "pt": "Mousse de maracujá",
+      "en": "",
+      "alergenios": []
     }
   },
   "rodape": {
