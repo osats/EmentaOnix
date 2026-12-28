@@ -1,40 +1,42 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-12-27",
+  "data": "2026-12-28",
   "preco": 19.5,
-  "atualizado": "2026-12-27T11:26:28",
+  "atualizado": "2026-12-28T10:22:41",
   "pratos": {
     "sopa": {
-      "pt": "Creme de legumes",
-      "en": "Vegetables cream",
+      "pt": "Creme de cenoura",
+      "en": "Carrot cream",
       "alergenios": [
         "B",
-        "E"
+        "N"
       ]
     },
     "peixe": {
-      "pt": "Arroz de polvo",
-      "en": "Octopus rice",
+      "pt": "Salmão com molho de manteiga",
+      "en": "Salmon with butter sauce",
       "alergenios": [
-        "D",
-        "O",
-        "P"
+        "O"
       ]
     },
     "carne": {
-      "pt": "Bife com três pimentas",
-      "en": "Three pepper steak",
+      "pt": "Lombo assado com molho de cogumelos",
+      "en": "Roast pork loin with sauce and mushrooms",
       "alergenios": [
         "A",
         "B",
-        "F",
-        "G"
+        "C",
+        "F"
       ]
     },
     "sobremesa": {
-      "pt": "Mousse de maracujá",
-      "en": "",
-      "alergenios": []
+      "pt": "Mousse de chocolate",
+      "en": "Chocolate mousse",
+      "alergenios": [
+        "A",
+        "B",
+        "I"
+      ]
     }
   },
   "rodape": {
