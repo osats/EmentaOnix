@@ -2,7 +2,7 @@
   "tipo": "menu_executivo",
   "data": "2026-12-28",
   "preco": 19.5,
-  "atualizado": "2026-12-28T10:22:51",
+  "atualizado": "2026-12-28T10:25:57",
   "pratos": {
     "sopa": {
       "pt": "Creme de cenoura",
@@ -13,9 +13,10 @@
       ]
     },
     "peixe": {
-      "pt": "Salmão com molho de manteiga",
-      "en": "Salmon with butter sauce",
+      "pt": "Miminhos de pescada",
+      "en": "Hake fillets",
       "alergenios": [
+        "D",
         "O"
       ]
     },
