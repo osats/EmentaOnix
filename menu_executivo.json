@@ -1,42 +1,40 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-12-28",
+  "data": "2026-12-29",
   "preco": 19.5,
-  "atualizado": "2026-12-28T10:25:57",
+  "atualizado": "2026-12-29T11:27:29",
   "pratos": {
     "sopa": {
-      "pt": "Creme de cenoura",
-      "en": "Carrot cream",
+      "pt": "Caldo verde",
+      "en": "Green soup",
       "alergenios": [
-        "B",
-        "N"
+        "A"
       ]
     },
     "peixe": {
-      "pt": "Miminhos de pescada",
-      "en": "Hake fillets",
+      "pt": "Salmão com batata assada e legumes",
+      "en": "Salmon with roast potatoes and vegetables",
       "alergenios": [
+        "A",
         "D",
+        "E",
         "O"
       ]
     },
     "carne": {
-      "pt": "Lombo assado com molho de cogumelos",
-      "en": "Roast pork loin with sauce and mushrooms",
+      "pt": "Bifanas estufadas com arroz",
+      "en": "Pork and rice",
       "alergenios": [
-        "A",
-        "B",
-        "C",
-        "F"
+        "I"
       ]
     },
     "sobremesa": {
-      "pt": "Mousse de chocolate",
-      "en": "Chocolate mousse",
+      "pt": "Mousse de manga",
+      "en": "Mango mousse",
       "alergenios": [
         "A",
         "B",
-        "I"
+        "C"
       ]
     }
   },
