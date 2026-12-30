@@ -1,40 +1,41 @@
 {
   "tipo": "menu_executivo",
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "preco": 19.5,
-  "atualizado": "2026-12-29T11:27:29",
+  "atualizado": "2026-12-30T16:01:09",
   "pratos": {
     "sopa": {
-      "pt": "Caldo verde",
-      "en": "Green soup",
+      "pt": "Sopa de espinafres",
+      "en": "Spinach soup",
       "alergenios": [
-        "A"
+        "B",
+        "E"
       ]
     },
     "peixe": {
-      "pt": "Salmão com batata assada e legumes",
-      "en": "Salmon with roast potatoes and vegetables",
+      "pt": "Bacalhau à Brás",
+      "en": "Codfish with straw potatoes, eggs, onions and olives",
       "alergenios": [
-        "A",
-        "D",
-        "E",
+        "B",
         "O"
       ]
     },
     "carne": {
-      "pt": "Bifanas estufadas com arroz",
-      "en": "Pork and rice",
+      "pt": "Panadinho com arroz de tomate",
+      "en": "Schnitzel with tomato rice",
       "alergenios": [
-        "I"
+        "A",
+        "C",
+        "E"
       ]
     },
     "sobremesa": {
-      "pt": "Mousse de manga",
-      "en": "Mango mousse",
+      "pt": "Mousse de chocolate",
+      "en": "Chocolate mousse",
       "alergenios": [
         "A",
         "B",
-        "C"
+        "I"
       ]
     }
   },
