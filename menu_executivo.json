@@ -1,40 +1,36 @@
 {
   "tipo": "menu_executivo",
-  "data": "2027-01-01",
+  "data": "2027-01-02",
   "preco": 19.5,
-  "atualizado": "2027-01-01T16:14:27",
+  "atualizado": "2027-01-02T13:09:40",
   "pratos": {
     "sopa": {
-      "pt": "Creme de cenoura",
-      "en": "Carrot cream",
+      "pt": "Sopa de alho francês",
+      "en": "Leek soup",
       "alergenios": [
-        "B",
-        "N"
+        "E"
       ]
     },
     "peixe": {
-      "pt": "Filetes à marinheiro",
-      "en": "Hake fillets with seafood sauce",
+      "pt": "Bacalhau com broa",
+      "en": "Baked cod with Portuguese cornbread crust",
       "alergenios": [
-        "A",
-        "M",
-        "O",
-        "P"
+        "D",
+        "F",
+        "O"
       ]
     },
     "carne": {
-      "pt": "Bife com três pimentas",
-      "en": "Three pepper steak",
+      "pt": "Borreguinho à beirã",
+      "en": "Lamb with roast potatoes and green beans",
       "alergenios": [
         "A",
-        "B",
-        "F",
-        "G"
+        "E"
       ]
     },
     "sobremesa": {
-      "pt": "Baba de camelo",
-      "en": "Caramel mousse with condensed milk and eggs",
+      "pt": "Leite creme",
+      "en": "Custard",
       "alergenios": [
         "A",
         "B",
